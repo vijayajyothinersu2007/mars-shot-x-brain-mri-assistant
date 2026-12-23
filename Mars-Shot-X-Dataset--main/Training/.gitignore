@@ -1,0 +1,7 @@
+Mars-Shot-X-Dataset--main/
+data/
+models/
+__pycache__/
+*.pyc
+.venv/
+venv/
