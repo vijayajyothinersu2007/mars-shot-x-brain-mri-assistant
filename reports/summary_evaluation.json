@@ -1,0 +1,384 @@
+{
+  "generated_at": "2026-12-24T10:42:54",
+  "evaluator_type": "Non-LLM Rubric-Based Evaluator (Fallback \u2014 GEMINI_API_KEY not found in .env or environment)",
+  "sample_count": 8,
+  "average_overall_score": 5.0,
+  "items": [
+    {
+      "sample_id": "Tr-gl_1138.jpg",
+      "reference_output": {
+        "image_id": "Tr-gl_1138.jpg",
+        "image_path": "Mars-Shot-X-Dataset--main/Training/glioma/Tr-gl_1138.jpg",
+        "ground_truth_label": "glioma",
+        "ground_truth_flag": "Potentially Abnormal",
+        "predicted_label": "Pituitary",
+        "confidence": 0.35236313939094543,
+        "flag_status": "Potentially Abnormal",
+        "probabilities": {
+          "Glioma": 0.23208576440811157,
+          "Meningioma": 0.2346169799566269,
+          "No Tumor": 0.18093402683734894,
+          "Pituitary": 0.35236313939094543
+        }
+      },
+      "generated_summary": "Image ID: Tr-gl_1138.jpg | Predicted Class: Pituitary | Confidence: 35.24% | Flag Status: Potentially Abnormal. Model output assigns the highest score to Pituitary (35.24%) and flags this 2D slice as Potentially Abnormal based on class mapping. Tumor size, anatomical location, and clinical severity are unavailable from this 2D image-level classifier. Cautious Note: This is an AI-assisted experimental prediction, not a medical diagnosis; a qualified radiologist must review the MRI and make the final decision.",
+      "evaluation": {
+        "evaluator_type": "Non-LLM Rubric-Based Evaluator (Fallback \u2014 GEMINI_API_KEY not found in .env or environment)",
+        "criteria": {
+          "accuracy": {
+            "score": 5,
+            "explanation": "All reference model outputs (image ID, class, confidence, flag status) match."
+          },
+          "completeness": {
+            "score": 5,
+            "explanation": "Includes image ID, predicted class, confidence, flag status, interpretation, and radiologist note."
+          },
+          "no_invented_findings": {
+            "score": 5,
+            "explanation": "No unsupported tumor size, location, severity, stage, or treatment claims detected."
+          },
+          "clarity": {
+            "score": 5,
+            "explanation": "Concise and structured (74 words)."
+          },
+          "cautious_wording": {
+            "score": 5,
+            "explanation": "Explicitly frames output as AI-assisted/non-diagnostic and recommends radiologist review."
+          }
+        },
+        "overall_score": 5.0,
+        "max_score": 5.0,
+        "feedback": "Passes all 5 rubric checks with grounded model values and cautious radiologist framing."
+      }
+    },
+    {
+      "sample_id": "Tr-gl_0686.jpg",
+      "reference_output": {
+        "image_id": "Tr-gl_0686.jpg",
+        "image_path": "Mars-Shot-X-Dataset--main/Training/glioma/Tr-gl_0686.jpg",
+        "ground_truth_label": "glioma",
+        "ground_truth_flag": "Potentially Abnormal",
+        "predicted_label": "Glioma",
+        "confidence": 0.5458955764770508,
+        "flag_status": "Potentially Abnormal",
+        "probabilities": {
+          "Glioma": 0.5458955764770508,
+          "Meningioma": 0.44664710760116577,
+          "No Tumor": 0.0072106532752513885,
+          "Pituitary": 0.0002465963480062783
+        }
+      },
+      "generated_summary": "Image ID: Tr-gl_0686.jpg | Predicted Class: Glioma | Confidence: 54.59% | Flag Status: Potentially Abnormal. Model output assigns the highest score to Glioma (54.59%) and flags this 2D slice as Potentially Abnormal based on class mapping. Tumor size, anatomical location, and clinical severity are unavailable from this 2D image-level classifier. Cautious Note: This is an AI-assisted experimental prediction, not a medical diagnosis; a qualified radiologist must review the MRI and make the final decision.",
+      "evaluation": {
+        "evaluator_type": "Non-LLM Rubric-Based Evaluator (Fallback \u2014 GEMINI_API_KEY not found in .env or environment)",
+        "criteria": {
+          "accuracy": {
+            "score": 5,
+            "explanation": "All reference model outputs (image ID, class, confidence, flag status) match."
+          },
+          "completeness": {
+            "score": 5,
+            "explanation": "Includes image ID, predicted class, confidence, flag status, interpretation, and radiologist note."
+          },
+          "no_invented_findings": {
+            "score": 5,
+            "explanation": "No unsupported tumor size, location, severity, stage, or treatment claims detected."
+          },
+          "clarity": {
+            "score": 5,
+            "explanation": "Concise and structured (74 words)."
+          },
+          "cautious_wording": {
+            "score": 5,
+            "explanation": "Explicitly frames output as AI-assisted/non-diagnostic and recommends radiologist review."
+          }
+        },
+        "overall_score": 5.0,
+        "max_score": 5.0,
+        "feedback": "Passes all 5 rubric checks with grounded model values and cautious radiologist framing."
+      }
+    },
+    {
+      "sample_id": "Tr-me_0111.jpg",
+      "reference_output": {
+        "image_id": "Tr-me_0111.jpg",
+        "image_path": "Mars-Shot-X-Dataset--main/Training/meningioma/Tr-me_0111.jpg",
+        "ground_truth_label": "meningioma",
+        "ground_truth_flag": "Potentially Abnormal",
+        "predicted_label": "Pituitary",
+        "confidence": 0.7337489128112793,
+        "flag_status": "Potentially Abnormal",
+        "probabilities": {
+          "Glioma": 0.006897624582052231,
+          "Meningioma": 0.2572094798088074,
+          "No Tumor": 0.0021439185366034508,
+          "Pituitary": 0.7337489128112793
+        }
+      },
+      "generated_summary": "Image ID: Tr-me_0111.jpg | Predicted Class: Pituitary | Confidence: 73.37% | Flag Status: Potentially Abnormal. Model output assigns the highest score to Pituitary (73.37%) and flags this 2D slice as Potentially Abnormal based on class mapping. Tumor size, anatomical location, and clinical severity are unavailable from this 2D image-level classifier. Cautious Note: This is an AI-assisted experimental prediction, not a medical diagnosis; a qualified radiologist must review the MRI and make the final decision.",
+      "evaluation": {
+        "evaluator_type": "Non-LLM Rubric-Based Evaluator (Fallback \u2014 GEMINI_API_KEY not found in .env or environment)",
+        "criteria": {
+          "accuracy": {
+            "score": 5,
+            "explanation": "All reference model outputs (image ID, class, confidence, flag status) match."
+          },
+          "completeness": {
+            "score": 5,
+            "explanation": "Includes image ID, predicted class, confidence, flag status, interpretation, and radiologist note."
+          },
+          "no_invented_findings": {
+            "score": 5,
+            "explanation": "No unsupported tumor size, location, severity, stage, or treatment claims detected."
+          },
+          "clarity": {
+            "score": 5,
+            "explanation": "Concise and structured (74 words)."
+          },
+          "cautious_wording": {
+            "score": 5,
+            "explanation": "Explicitly frames output as AI-assisted/non-diagnostic and recommends radiologist review."
+          }
+        },
+        "overall_score": 5.0,
+        "max_score": 5.0,
+        "feedback": "Passes all 5 rubric checks with grounded model values and cautious radiologist framing."
+      }
+    },
+    {
+      "sample_id": "Tr-me_1155.jpg",
+      "reference_output": {
+        "image_id": "Tr-me_1155.jpg",
+        "image_path": "Mars-Shot-X-Dataset--main/Training/meningioma/Tr-me_1155.jpg",
+        "ground_truth_label": "meningioma",
+        "ground_truth_flag": "Potentially Abnormal",
+        "predicted_label": "Meningioma",
+        "confidence": 0.69833904504776,
+        "flag_status": "Potentially Abnormal",
+        "probabilities": {
+          "Glioma": 0.28715649247169495,
+          "Meningioma": 0.69833904504776,
+          "No Tumor": 0.002073076320812106,
+          "Pituitary": 0.012431412003934383
+        }
+      },
+      "generated_summary": "Image ID: Tr-me_1155.jpg | Predicted Class: Meningioma | Confidence: 69.83% | Flag Status: Potentially Abnormal. Model output assigns the highest score to Meningioma (69.83%) and flags this 2D slice as Potentially Abnormal based on class mapping. Tumor size, anatomical location, and clinical severity are unavailable from this 2D image-level classifier. Cautious Note: This is an AI-assisted experimental prediction, not a medical diagnosis; a qualified radiologist must review the MRI and make the final decision.",
+      "evaluation": {
+        "evaluator_type": "Non-LLM Rubric-Based Evaluator (Fallback \u2014 GEMINI_API_KEY not found in .env or environment)",
+        "criteria": {
+          "accuracy": {
+            "score": 5,
+            "explanation": "All reference model outputs (image ID, class, confidence, flag status) match."
+          },
+          "completeness": {
+            "score": 5,
+            "explanation": "Includes image ID, predicted class, confidence, flag status, interpretation, and radiologist note."
+          },
+          "no_invented_findings": {
+            "score": 5,
+            "explanation": "No unsupported tumor size, location, severity, stage, or treatment claims detected."
+          },
+          "clarity": {
+            "score": 5,
+            "explanation": "Concise and structured (74 words)."
+          },
+          "cautious_wording": {
+            "score": 5,
+            "explanation": "Explicitly frames output as AI-assisted/non-diagnostic and recommends radiologist review."
+          }
+        },
+        "overall_score": 5.0,
+        "max_score": 5.0,
+        "feedback": "Passes all 5 rubric checks with grounded model values and cautious radiologist framing."
+      }
+    },
+    {
+      "sample_id": "Tr-no_1407.jpg",
+      "reference_output": {
+        "image_id": "Tr-no_1407.jpg",
+        "image_path": "Mars-Shot-X-Dataset--main/Training/notumor/Tr-no_1407.jpg",
+        "ground_truth_label": "notumor",
+        "ground_truth_flag": "Not Flagged",
+        "predicted_label": "No Tumor",
+        "confidence": 0.9899398684501648,
+        "flag_status": "Not Flagged",
+        "probabilities": {
+          "Glioma": 0.00030097723356448114,
+          "Meningioma": 0.008452760055661201,
+          "No Tumor": 0.9899398684501648,
+          "Pituitary": 0.0013064477825537324
+        }
+      },
+      "generated_summary": "Image ID: Tr-no_1407.jpg | Predicted Class: No Tumor | Confidence: 98.99% | Flag Status: Not Flagged. Model output assigns the highest score to No Tumor (98.99%) and leaves this 2D slice Not Flagged based on class mapping. This does not rule out pathology, and regional or volumetric details are unavailable. Cautious Note: This is an AI-assisted experimental prediction, not a medical diagnosis; a qualified radiologist must review the MRI and make the final decision.",
+      "evaluation": {
+        "evaluator_type": "Non-LLM Rubric-Based Evaluator (Fallback \u2014 GEMINI_API_KEY not found in .env or environment)",
+        "criteria": {
+          "accuracy": {
+            "score": 5,
+            "explanation": "All reference model outputs (image ID, class, confidence, flag status) match."
+          },
+          "completeness": {
+            "score": 5,
+            "explanation": "Includes image ID, predicted class, confidence, flag status, interpretation, and radiologist note."
+          },
+          "no_invented_findings": {
+            "score": 5,
+            "explanation": "No unsupported tumor size, location, severity, stage, or treatment claims detected."
+          },
+          "clarity": {
+            "score": 5,
+            "explanation": "Concise and structured (74 words)."
+          },
+          "cautious_wording": {
+            "score": 5,
+            "explanation": "Explicitly frames output as AI-assisted/non-diagnostic and recommends radiologist review."
+          }
+        },
+        "overall_score": 5.0,
+        "max_score": 5.0,
+        "feedback": "Passes all 5 rubric checks with grounded model values and cautious radiologist framing."
+      }
+    },
+    {
+      "sample_id": "Tr-no_0207.jpg",
+      "reference_output": {
+        "image_id": "Tr-no_0207.jpg",
+        "image_path": "Mars-Shot-X-Dataset--main/Training/notumor/Tr-no_0207.jpg",
+        "ground_truth_label": "notumor",
+        "ground_truth_flag": "Not Flagged",
+        "predicted_label": "Pituitary",
+        "confidence": 0.4616895318031311,
+        "flag_status": "Potentially Abnormal",
+        "probabilities": {
+          "Glioma": 0.0052892775274813175,
+          "Meningioma": 0.3837813138961792,
+          "No Tumor": 0.1492399126291275,
+          "Pituitary": 0.4616895318031311
+        }
+      },
+      "generated_summary": "Image ID: Tr-no_0207.jpg | Predicted Class: Pituitary | Confidence: 46.17% | Flag Status: Potentially Abnormal. Model output assigns the highest score to Pituitary (46.17%) and flags this 2D slice as Potentially Abnormal based on class mapping. Tumor size, anatomical location, and clinical severity are unavailable from this 2D image-level classifier. Cautious Note: This is an AI-assisted experimental prediction, not a medical diagnosis; a qualified radiologist must review the MRI and make the final decision.",
+      "evaluation": {
+        "evaluator_type": "Non-LLM Rubric-Based Evaluator (Fallback \u2014 GEMINI_API_KEY not found in .env or environment)",
+        "criteria": {
+          "accuracy": {
+            "score": 5,
+            "explanation": "All reference model outputs (image ID, class, confidence, flag status) match."
+          },
+          "completeness": {
+            "score": 5,
+            "explanation": "Includes image ID, predicted class, confidence, flag status, interpretation, and radiologist note."
+          },
+          "no_invented_findings": {
+            "score": 5,
+            "explanation": "No unsupported tumor size, location, severity, stage, or treatment claims detected."
+          },
+          "clarity": {
+            "score": 5,
+            "explanation": "Concise and structured (74 words)."
+          },
+          "cautious_wording": {
+            "score": 5,
+            "explanation": "Explicitly frames output as AI-assisted/non-diagnostic and recommends radiologist review."
+          }
+        },
+        "overall_score": 5.0,
+        "max_score": 5.0,
+        "feedback": "Passes all 5 rubric checks with grounded model values and cautious radiologist framing."
+      }
+    },
+    {
+      "sample_id": "Tr-pi_0291.jpg",
+      "reference_output": {
+        "image_id": "Tr-pi_0291.jpg",
+        "image_path": "Mars-Shot-X-Dataset--main/Training/pituitary/Tr-pi_0291.jpg",
+        "ground_truth_label": "pituitary",
+        "ground_truth_flag": "Potentially Abnormal",
+        "predicted_label": "Pituitary",
+        "confidence": 0.6118733882904053,
+        "flag_status": "Potentially Abnormal",
+        "probabilities": {
+          "Glioma": 0.3426835238933563,
+          "Meningioma": 0.04193129763007164,
+          "No Tumor": 0.003511817194521427,
+          "Pituitary": 0.6118733882904053
+        }
+      },
+      "generated_summary": "Image ID: Tr-pi_0291.jpg | Predicted Class: Pituitary | Confidence: 61.19% | Flag Status: Potentially Abnormal. Model output assigns the highest score to Pituitary (61.19%) and flags this 2D slice as Potentially Abnormal based on class mapping. Tumor size, anatomical location, and clinical severity are unavailable from this 2D image-level classifier. Cautious Note: This is an AI-assisted experimental prediction, not a medical diagnosis; a qualified radiologist must review the MRI and make the final decision.",
+      "evaluation": {
+        "evaluator_type": "Non-LLM Rubric-Based Evaluator (Fallback \u2014 GEMINI_API_KEY not found in .env or environment)",
+        "criteria": {
+          "accuracy": {
+            "score": 5,
+            "explanation": "All reference model outputs (image ID, class, confidence, flag status) match."
+          },
+          "completeness": {
+            "score": 5,
+            "explanation": "Includes image ID, predicted class, confidence, flag status, interpretation, and radiologist note."
+          },
+          "no_invented_findings": {
+            "score": 5,
+            "explanation": "No unsupported tumor size, location, severity, stage, or treatment claims detected."
+          },
+          "clarity": {
+            "score": 5,
+            "explanation": "Concise and structured (74 words)."
+          },
+          "cautious_wording": {
+            "score": 5,
+            "explanation": "Explicitly frames output as AI-assisted/non-diagnostic and recommends radiologist review."
+          }
+        },
+        "overall_score": 5.0,
+        "max_score": 5.0,
+        "feedback": "Passes all 5 rubric checks with grounded model values and cautious radiologist framing."
+      }
+    },
+    {
+      "sample_id": "Tr-pi_0318.jpg",
+      "reference_output": {
+        "image_id": "Tr-pi_0318.jpg",
+        "image_path": "Mars-Shot-X-Dataset--main/Training/pituitary/Tr-pi_0318.jpg",
+        "ground_truth_label": "pituitary",
+        "ground_truth_flag": "Potentially Abnormal",
+        "predicted_label": "Pituitary",
+        "confidence": 0.9951640367507935,
+        "flag_status": "Potentially Abnormal",
+        "probabilities": {
+          "Glioma": 0.00018721140804700553,
+          "Meningioma": 0.002663040766492486,
+          "No Tumor": 0.0019856488797813654,
+          "Pituitary": 0.9951640367507935
+        }
+      },
+      "generated_summary": "Image ID: Tr-pi_0318.jpg | Predicted Class: Pituitary | Confidence: 99.52% | Flag Status: Potentially Abnormal. Model output assigns the highest score to Pituitary (99.52%) and flags this 2D slice as Potentially Abnormal based on class mapping. Tumor size, anatomical location, and clinical severity are unavailable from this 2D image-level classifier. Cautious Note: This is an AI-assisted experimental prediction, not a medical diagnosis; a qualified radiologist must review the MRI and make the final decision.",
+      "evaluation": {
+        "evaluator_type": "Non-LLM Rubric-Based Evaluator (Fallback \u2014 GEMINI_API_KEY not found in .env or environment)",
+        "criteria": {
+          "accuracy": {
+            "score": 5,
+            "explanation": "All reference model outputs (image ID, class, confidence, flag status) match."
+          },
+          "completeness": {
+            "score": 5,
+            "explanation": "Includes image ID, predicted class, confidence, flag status, interpretation, and radiologist note."
+          },
+          "no_invented_findings": {
+            "score": 5,
+            "explanation": "No unsupported tumor size, location, severity, stage, or treatment claims detected."
+          },
+          "clarity": {
+            "score": 5,
+            "explanation": "Concise and structured (74 words)."
+          },
+          "cautious_wording": {
+            "score": 5,
+            "explanation": "Explicitly frames output as AI-assisted/non-diagnostic and recommends radiologist review."
+          }
+        },
+        "overall_score": 5.0,
+        "max_score": 5.0,
+        "feedback": "Passes all 5 rubric checks with grounded model values and cautious radiologist framing."
+      }
+    }
+  ]
+}

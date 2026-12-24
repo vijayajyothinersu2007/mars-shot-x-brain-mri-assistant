@@ -1,0 +1,87 @@
+{
+  "accuracy": 0.9024390243902439,
+  "precision": 0.9004548180326102,
+  "recall": 0.9024390243902439,
+  "f1": 0.8995801941731548,
+  "macro_f1": 0.8958047717373536,
+  "weighted_f1": 0.8995801941731548,
+  "confusion_matrix": [
+    [
+      181,
+      16,
+      1,
+      1
+    ],
+    [
+      23,
+      146,
+      13,
+      20
+    ],
+    [
+      0,
+      3,
+      235,
+      2
+    ],
+    [
+      0,
+      5,
+      0,
+      215
+    ]
+  ],
+  "per_class": {
+    "Glioma": {
+      "precision": 0.8872549019607843,
+      "recall": 0.9095477386934674,
+      "f1": 0.8982630272952854,
+      "support": 199
+    },
+    "Meningioma": {
+      "precision": 0.8588235294117647,
+      "recall": 0.7227722772277227,
+      "f1": 0.7849462365591398,
+      "support": 202
+    },
+    "No Tumor": {
+      "precision": 0.9437751004016064,
+      "recall": 0.9791666666666666,
+      "f1": 0.9611451942740287,
+      "support": 240
+    },
+    "Pituitary": {
+      "precision": 0.9033613445378151,
+      "recall": 0.9772727272727273,
+      "f1": 0.9388646288209607,
+      "support": 220
+    }
+  },
+  "test_samples": 861,
+  "binary_abnormal_flag": {
+    "total_images": 861,
+    "correctly_flagged_tp": 607,
+    "incorrectly_flagged_fp": 5,
+    "missed_abnormal_fn": 14,
+    "correctly_unflagged_tn": 235,
+    "accuracy": 0.9779326364692218,
+    "precision": 0.9918300653594772,
+    "recall": 0.9774557165861514,
+    "f1": 0.9845904298459044,
+    "support": 621,
+    "confusion_matrix": [
+      [
+        235,
+        5
+      ],
+      [
+        14,
+        607
+      ]
+    ],
+    "labels": [
+      "Not Flagged (0)",
+      "Potentially Abnormal (1)"
+    ]
+  }
+}

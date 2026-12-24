@@ -1,0 +1,70 @@
+{
+  "split": "val",
+  "checkpoint": "C:\\Users\\Nvija\\OneDrive\\Desktop\\BRAIN\\models\\best_model.keras",
+  "class_indices": {
+    "glioma": 0,
+    "meningioma": 1,
+    "notumor": 2,
+    "pituitary": 3
+  },
+  "per_class": {
+    "glioma": {
+      "precision": 0.863013698630137,
+      "recall": 0.9545454545454546,
+      "f1": 0.9064748201438849,
+      "support": 198
+    },
+    "meningioma": {
+      "precision": 0.8902439024390244,
+      "recall": 0.73,
+      "f1": 0.8021978021978022,
+      "support": 200
+    },
+    "notumor": {
+      "precision": 0.9588477366255144,
+      "recall": 0.9748953974895398,
+      "f1": 0.966804979253112,
+      "support": 239
+    },
+    "pituitary": {
+      "precision": 0.9082969432314411,
+      "recall": 0.9541284403669725,
+      "f1": 0.930648769574944,
+      "support": 218
+    }
+  },
+  "macro_f1": 0.9015315927924358,
+  "weighted_f1": 0.9051104054232529,
+  "confusion_matrix": [
+    [
+      189,
+      8,
+      0,
+      1
+    ],
+    [
+      27,
+      146,
+      9,
+      18
+    ],
+    [
+      1,
+      3,
+      233,
+      2
+    ],
+    [
+      2,
+      7,
+      1,
+      208
+    ]
+  ],
+  "binary_abnormal_flag": {
+    "precision": 0.9901960784313726,
+    "recall": 0.9837662337662337,
+    "f1": 0.9869706840390879,
+    "support": 616
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "reviews": {
+    "Tr-gl_1138.jpg": {
+      "scores": {
+        "accuracy": 5,
+        "completeness": 5,
+        "no_invented_findings": 5,
+        "clarity": 5,
+        "cautious_wording": 5
+      },
+      "overall_score": 5.0,
+      "comments": ""
+    },
+    "Tr-me_0111.jpg": {
+      "scores": {
+        "accuracy": 3,
+        "completeness": 4,
+        "no_invented_findings": 4,
+        "clarity": 4,
+        "cautious_wording": 5
+      },
+      "overall_score": 4.0,
+      "comments": "no comments "
+    },
+    "Tr-pi_0291.jpg": {
+      "scores": {
+        "accuracy": 3,
+        "completeness": 4,
+        "no_invented_findings": 4,
+        "clarity": 3,
+        "cautious_wording": 5
+      },
+      "overall_score": 3.8,
+      "comments": "excellent"
+    }
+  },
+  "rubric_improvements": "5 star"
+}
