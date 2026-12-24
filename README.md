@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NeuroLens – Brain MRI Review Assistant
 
 NeuroLens is a premium Streamlit dashboard for reviewing 2D brain MRI images
@@ -158,3 +159,6 @@ Before committing, confirm `git status` does not include
 ### Manual Review Workflow
 - Integrated into `views/model_evaluation.py` (`Manual Review of Sample Summaries`): reviewers inspect each sample summary alongside its reference model output, score the 5 rubric criteria, add comments, and explicitly click **Save Manual Review** (summaries are never auto-marked as reviewed).
 - Human scores are compared against rubric judge scores with criterion-level disagreements highlighted, and rubric improvement notes are persisted to `reports/manual_reviews.json`.
+=======
+# mars-shot-x-brain-mri-assistant
+>>>>>>> 1051edba8aeb74c8516c693c22d4916886c1bbb1
